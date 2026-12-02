@@ -1,0 +1,99 @@
+body {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 0 20px;
+    background-color: #f8f9fa;
+    color: #212529;
+    font-family: system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+}
+
+h1 {
+    text-align: center;
+    color: #1e3a5f;
+    margin-bottom: 28px;
+    font-weight: 700;
+}
+
+form {
+    background-color: #ffffff;
+    padding: 16px 20px;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+input[type="text"],
+select {
+    padding: 6px 12px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    flex: 1;
+    min-width: 120px;
+}
+
+/* Style search buttons without overriding Bootstrap's .btn classes inside the modal */
+form button {
+    background-color: #1e3a5f;
+    color: #ffffff;
+    border: none;
+    padding: 7px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+form button:hover {
+    background-color: #152943;
+}
+
+/* Author links on results.ejs */
+em a {
+    color: #0d6efd;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+em a:hover {
+    text-decoration: underline;
+}
+
+/* Author info inside the Bootstrap modal */
+#authorInfo {
+    text-align: center;
+}
+
+#authorInfo h1 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+}
+
+#authorInfo img {
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+#authorInfo div {
+    text-align: left;
+    background-color: #f8f9fa;
+    padding: 12px 15px;
+    border-radius: 6px;
+}
+
+/* Footer */
+hr {
+    margin-top: 36px;
+}
+
+footer {
+    text-align: center;
+    color: #6c757d;
+    font-size: 0.9rem;
+    padding-bottom: 20px;
+}
